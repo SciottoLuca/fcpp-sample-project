@@ -1,3 +1,4 @@
 [submodule "fcpp"]
 	path = fcpp
-	url = https://github.com/fcpp/fcpp.git
+	url = https://github.com/SciottoLuca/fcpp.git
+	branch = dev
