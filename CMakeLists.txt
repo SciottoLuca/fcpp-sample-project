@@ -12,6 +12,7 @@ project(
 fcpp_target(./run/apartment_walk.cpp                ON)
 fcpp_target(./run/channel_broadcast.cpp             ON)
 fcpp_target(./run/collection_compare.cpp            OFF)
+fcpp_target(./run/collision_demo.cpp                ON)
 fcpp_target(./run/message_dispatch.cpp              ON)
 fcpp_target(./run/spreading_collection_batch.cpp    OFF)
 fcpp_target(./run/spreading_collection_gui.cpp      ON)
